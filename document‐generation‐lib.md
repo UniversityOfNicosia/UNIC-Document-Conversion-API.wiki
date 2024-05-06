@@ -259,19 +259,3 @@ documentLibrary.createDocumentWithStructure(inputJson)
   .then((path) => console.log(`Document created at: ${path}`))
   .catch((error) => console.error('Error creating document:', error));
 ```
-
-### Error Handling
-
-It's crucial to implement error handling in your application to manage any potential issues, such as invalid inputs or problems during document generation.
-
-## Advanced Usage
-
-For more complex documents, refer to the `officegen` documentation to understand all supported elements and styles. The UNIC Document Generator Library supports these features as part of the `inputJson` configuration.
-
-## Contributing
-
-Contributions are highly appreciated! If you have improvement suggestions or encounter any issues, please submit them via the project's issue tracker.
-
-## License
-
-This library is distributed under the [MIT License](https://opensource.org/licenses/MIT). Ensure you review the license terms before utilizing or contributing to the project.
